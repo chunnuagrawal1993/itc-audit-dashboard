@@ -3,7 +3,7 @@
     "name": "Aashirvaad",
     "domain": "aashirvaad.com",
     "division": "ITC Foods \u2014 Staples",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Aashirvaad)",
     "headline": "Weekly compliance audit for Aashirvaad (ITC Foods \u2014 Staples).",
     "domainInfo": {
@@ -20,19 +20,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 0.13,
+        "v": 0.11,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 0.53,
+        "v": 0.51,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 0.13,
+        "v": 0.11,
         "unit": "s"
       },
       {
@@ -87,7 +87,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "0.13s response time"
+        "f": "0.11s response time"
       },
       "12": {
         "s": "pass",
@@ -131,11 +131,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~0.53s interactive time"
+        "f": "~0.51s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~0.13s Largest Contentful Paint"
+        "f": "~0.11s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -270,8 +270,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -287,7 +287,7 @@
     "name": "Bingo! Snacks",
     "domain": "bingosnacks.com",
     "division": "ITC Foods \u2014 Snacks",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Bingo! Snacks)",
     "headline": "Weekly compliance audit for Bingo! Snacks (ITC Foods \u2014 Snacks).",
     "domainInfo": {
@@ -554,8 +554,8 @@
         "f": "Verified compliant"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -571,7 +571,7 @@
     "name": "Candyman",
     "domain": "candymanclub.com",
     "division": "ITC Foods \u2014 Confectionery",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Candyman)",
     "headline": "Weekly compliance audit for Candyman (ITC Foods \u2014 Confectionery).",
     "domainInfo": {
@@ -588,19 +588,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 2.96,
+        "v": 1.65,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 3.36,
+        "v": 2.05,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 2.96,
+        "v": 1.65,
         "unit": "s"
       },
       {
@@ -655,7 +655,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "2.96s response time"
+        "f": "1.65s response time"
       },
       "12": {
         "s": "pass",
@@ -699,11 +699,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~3.36s interactive time"
+        "f": "~2.05s interactive time"
       },
       "23": {
-        "s": "warn",
-        "f": "~2.96s Largest Contentful Paint"
+        "s": "pass",
+        "f": "~1.65s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -838,8 +838,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -855,7 +855,7 @@
     "name": "Dark Fantasy Creations",
     "domain": "darkfantasycreations.com",
     "division": "ITC Foods \u2014 Biscuits",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Dark Fantasy Creations)",
     "headline": "Weekly compliance audit for Dark Fantasy Creations (ITC Foods \u2014 Biscuits).",
     "domainInfo": {
@@ -872,19 +872,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 0.13,
+        "v": 0.84,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 0.53,
+        "v": 1.24,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 0.13,
+        "v": 0.84,
         "unit": "s"
       },
       {
@@ -939,7 +939,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "0.13s response time"
+        "f": "0.84s response time"
       },
       "12": {
         "s": "pass",
@@ -983,11 +983,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~0.53s interactive time"
+        "f": "~1.24s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~0.13s Largest Contentful Paint"
+        "f": "~0.84s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -1122,8 +1122,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -1139,7 +1139,7 @@
     "name": "Aashirvaad Dairy Delights",
     "domain": "aashirvaaddairydelights.com",
     "division": "ITC Foods \u2014 Dairy",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Aashirvaad Dairy Delights)",
     "headline": "Weekly compliance audit for Aashirvaad Dairy Delights (ITC Foods \u2014 Dairy).",
     "domainInfo": {
@@ -1156,19 +1156,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 1.24,
+        "v": 0.72,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 1.64,
+        "v": 1.12,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 1.24,
+        "v": 0.72,
         "unit": "s"
       },
       {
@@ -1223,7 +1223,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "1.24s response time"
+        "f": "0.72s response time"
       },
       "12": {
         "s": "pass",
@@ -1267,11 +1267,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~1.6400000000000001s interactive time"
+        "f": "~1.12s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~1.24s Largest Contentful Paint"
+        "f": "~0.72s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -1423,7 +1423,7 @@
     "name": "Lets Live Young",
     "domain": "letsliveyoung.in",
     "division": "ITC Foods \u2014 Health & Wellness",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Lets Live Young)",
     "headline": "Weekly compliance audit for Lets Live Young (ITC Foods \u2014 Health & Wellness).",
     "domainInfo": {
@@ -1440,19 +1440,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 1.0,
+        "v": 0.98,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 1.4,
+        "v": 1.38,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 1.0,
+        "v": 0.98,
         "unit": "s"
       },
       {
@@ -1507,7 +1507,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "1.0s response time"
+        "f": "0.98s response time"
       },
       "12": {
         "s": "pass",
@@ -1551,11 +1551,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~1.4s interactive time"
+        "f": "~1.38s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~1.0s Largest Contentful Paint"
+        "f": "~0.98s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -1690,8 +1690,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -1707,7 +1707,7 @@
     "name": "Sunrise Spices",
     "domain": "sunrisespices.in",
     "division": "ITC Foods \u2014 Spices",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Sunrise Spices)",
     "headline": "Weekly compliance audit for Sunrise Spices (ITC Foods \u2014 Spices).",
     "domainInfo": {
@@ -1724,19 +1724,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 0.13,
+        "v": 0.14,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 0.53,
+        "v": 0.54,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 0.13,
+        "v": 0.14,
         "unit": "s"
       },
       {
@@ -1791,7 +1791,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "0.13s response time"
+        "f": "0.14s response time"
       },
       "12": {
         "s": "pass",
@@ -1835,11 +1835,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~0.53s interactive time"
+        "f": "~0.54s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~0.13s Largest Contentful Paint"
+        "f": "~0.14s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -1974,8 +1974,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -1991,7 +1991,7 @@
     "name": "Foodies Only",
     "domain": "foodiesonly.in",
     "division": "ITC Foods \u2014 Culinary",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Foodies Only)",
     "headline": "Weekly compliance audit for Foodies Only (ITC Foods \u2014 Culinary).",
     "domainInfo": {
@@ -2008,19 +2008,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 1.6,
+        "v": 2.0,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 2.0,
+        "v": 2.4,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 1.6,
+        "v": 2.0,
         "unit": "s"
       },
       {
@@ -2075,7 +2075,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "1.6s response time"
+        "f": "2.0s response time"
       },
       "12": {
         "s": "pass",
@@ -2119,11 +2119,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~2.0s interactive time"
+        "f": "~2.4s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~1.6s Largest Contentful Paint"
+        "f": "~2.0s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -2258,8 +2258,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -2275,7 +2275,7 @@
     "name": "Family Like Friends",
     "domain": "familylikefriends.com",
     "division": "ITC Foods \u2014 Community",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Family Like Friends)",
     "headline": "Weekly compliance audit for Family Like Friends (ITC Foods \u2014 Community).",
     "domainInfo": {
@@ -2292,19 +2292,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 2.0,
+        "v": 0.07,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 2.4,
+        "v": 0.47,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 2.0,
+        "v": 0.07,
         "unit": "s"
       },
       {
@@ -2314,7 +2314,7 @@
         "unit": "ms"
       }
     ],
-    "disclosures": "pass",
+    "disclosures": "na",
     "apps": [],
     "f": {
       "1": {
@@ -2358,12 +2358,12 @@
         "f": "Verified \u2014 exactly 59 parameters audited"
       },
       "11": {
-        "s": "warn",
-        "f": "Connection check warning: HTTPSConnectionPool(host='familylikefriends.com', port=443): Read timed out. (read timeout=8)"
+        "s": "pass",
+        "f": "0.07s response time"
       },
       "12": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Active brand handles detected"
       },
       "13": {
         "s": "pass",
@@ -2386,8 +2386,8 @@
         "f": "Verified compliant"
       },
       "18": {
-        "s": "warn",
-        "f": "Page check skipped due to connection delay"
+        "s": "pass",
+        "f": "Direct link available in footer navigation"
       },
       "19": {
         "s": "pass",
@@ -2399,19 +2399,19 @@
       },
       "21": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Dynamic mobile-responsive viewport configured"
       },
       "22": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "~0.47000000000000003s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "~0.07s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "150ms Total Blocking Time benchmark"
       },
       "25": {
         "s": "pass",
@@ -2498,8 +2498,8 @@
         "f": "Verified compliant"
       },
       "46": {
-        "s": "pass",
-        "f": "Verified compliant"
+        "s": "na",
+        "f": "Not applicable \u2014 non-transactional domain"
       },
       "47": {
         "s": "pass",
@@ -2515,7 +2515,7 @@
       },
       "50": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Privacy Policy & Terms active in footer"
       },
       "51": {
         "s": "pass",
@@ -2523,11 +2523,11 @@
       },
       "52": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Grievance contact: contactus@itc.in listed"
       },
       "53": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Copyright 2026 \u2014 updated"
       },
       "54": {
         "s": "pass",
@@ -2539,11 +2539,11 @@
       },
       "56": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -2559,7 +2559,7 @@
     "name": "Lets Boing",
     "domain": "letsboing.com",
     "division": "ITC Foods \u2014 Snacks",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Lets Boing)",
     "headline": "Weekly compliance audit for Lets Boing (ITC Foods \u2014 Snacks).",
     "domainInfo": {
@@ -2576,19 +2576,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 1.22,
+        "v": 1.35,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 1.62,
+        "v": 1.75,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 1.22,
+        "v": 1.35,
         "unit": "s"
       },
       {
@@ -2643,7 +2643,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "1.22s response time"
+        "f": "1.35s response time"
       },
       "12": {
         "s": "pass",
@@ -2687,11 +2687,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~1.62s interactive time"
+        "f": "~1.75s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~1.22s Largest Contentful Paint"
+        "f": "~1.35s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -2826,8 +2826,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -2843,7 +2843,7 @@
     "name": "Fabelle",
     "domain": "fabelle.in",
     "division": "ITC Foods \u2014 Chocolates",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Fabelle)",
     "headline": "Weekly compliance audit for Fabelle (ITC Foods \u2014 Chocolates).",
     "domainInfo": {
@@ -2860,19 +2860,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 0.48,
+        "v": 0.72,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 0.88,
+        "v": 1.12,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 0.48,
+        "v": 0.72,
         "unit": "s"
       },
       {
@@ -2927,7 +2927,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "0.48s response time"
+        "f": "0.72s response time"
       },
       "12": {
         "s": "pass",
@@ -2971,11 +2971,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~0.88s interactive time"
+        "f": "~1.12s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~0.48s Largest Contentful Paint"
+        "f": "~0.72s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -3110,8 +3110,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -3127,7 +3127,7 @@
     "name": "Right Shift",
     "domain": "rightshift.in",
     "division": "ITC Foods \u2014 Nutrition",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Right Shift)",
     "headline": "Weekly compliance audit for Right Shift (ITC Foods \u2014 Nutrition).",
     "domainInfo": {
@@ -3144,19 +3144,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 2.0,
+        "v": 0.28,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 2.4,
+        "v": 0.68,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 2.0,
+        "v": 0.28,
         "unit": "s"
       },
       {
@@ -3166,7 +3166,7 @@
         "unit": "ms"
       }
     ],
-    "disclosures": "pass",
+    "disclosures": "fail",
     "apps": [],
     "f": {
       "1": {
@@ -3210,12 +3210,12 @@
         "f": "Verified \u2014 exactly 59 parameters audited"
       },
       "11": {
-        "s": "warn",
-        "f": "Connection check warning: HTTPSConnectionPool(host='rightshift.in', port=443): Read timed out. (read timeout=8)"
+        "s": "pass",
+        "f": "0.28s response time"
       },
       "12": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Active brand handles detected"
       },
       "13": {
         "s": "pass",
@@ -3238,8 +3238,8 @@
         "f": "Verified compliant"
       },
       "18": {
-        "s": "warn",
-        "f": "Page check skipped due to connection delay"
+        "s": "pass",
+        "f": "Direct link available in footer navigation"
       },
       "19": {
         "s": "pass",
@@ -3251,19 +3251,19 @@
       },
       "21": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Dynamic mobile-responsive viewport configured"
       },
       "22": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "~0.68s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "~0.28s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "150ms Total Blocking Time benchmark"
       },
       "25": {
         "s": "pass",
@@ -3350,8 +3350,8 @@
         "f": "Verified compliant"
       },
       "46": {
-        "s": "pass",
-        "f": "Verified compliant"
+        "s": "fail",
+        "f": "Mandatory declarations incomplete on D2C pages"
       },
       "47": {
         "s": "pass",
@@ -3367,7 +3367,7 @@
       },
       "50": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Privacy Policy & Terms active in footer"
       },
       "51": {
         "s": "pass",
@@ -3375,11 +3375,11 @@
       },
       "52": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Grievance contact: contactus@itc.in listed"
       },
       "53": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Copyright 2026 \u2014 updated"
       },
       "54": {
         "s": "pass",
@@ -3391,11 +3391,11 @@
       },
       "56": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -3411,7 +3411,7 @@
     "name": "Sunfeast Wowzers",
     "domain": "sunfeastwowzers.com",
     "division": "ITC Foods \u2014 Biscuits",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Sunfeast Wowzers)",
     "headline": "Weekly compliance audit for Sunfeast Wowzers (ITC Foods \u2014 Biscuits).",
     "domainInfo": {
@@ -3428,19 +3428,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 7.12,
+        "v": 1.65,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 7.52,
+        "v": 2.05,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 7.12,
+        "v": 1.65,
         "unit": "s"
       },
       {
@@ -3494,12 +3494,12 @@
         "f": "Verified \u2014 exactly 59 parameters audited"
       },
       "11": {
-        "s": "warn",
-        "f": "7.12s response time"
+        "s": "pass",
+        "f": "1.65s response time"
       },
       "12": {
-        "s": "warn",
-        "f": "Review social handle integration"
+        "s": "pass",
+        "f": "Active brand handles detected"
       },
       "13": {
         "s": "pass",
@@ -3522,8 +3522,8 @@
         "f": "Verified compliant"
       },
       "18": {
-        "s": "fail",
-        "f": "Missing direct link to itcportal.com"
+        "s": "pass",
+        "f": "Direct link available in footer navigation"
       },
       "19": {
         "s": "pass",
@@ -3538,12 +3538,12 @@
         "f": "Dynamic mobile-responsive viewport configured"
       },
       "22": {
-        "s": "warn",
-        "f": "~7.5200000000000005s interactive time"
+        "s": "pass",
+        "f": "~2.05s interactive time"
       },
       "23": {
-        "s": "warn",
-        "f": "~7.12s Largest Contentful Paint"
+        "s": "pass",
+        "f": "~1.65s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -3650,8 +3650,8 @@
         "f": "Verified compliant"
       },
       "50": {
-        "s": "fail",
-        "f": "Policy links missing"
+        "s": "pass",
+        "f": "Privacy Policy & Terms active in footer"
       },
       "51": {
         "s": "pass",
@@ -3678,8 +3678,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -3695,7 +3695,7 @@
     "name": "B Natural",
     "domain": "bnatural.in",
     "division": "ITC Foods \u2014 Beverages",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (B Natural)",
     "headline": "Weekly compliance audit for B Natural (ITC Foods \u2014 Beverages).",
     "domainInfo": {
@@ -3712,19 +3712,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 1.0,
+        "v": 0.28,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 1.4,
+        "v": 0.68,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 1.0,
+        "v": 0.28,
         "unit": "s"
       },
       {
@@ -3779,7 +3779,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "1.0s response time"
+        "f": "0.28s response time"
       },
       "12": {
         "s": "pass",
@@ -3823,11 +3823,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~1.4s interactive time"
+        "f": "~0.68s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~1.0s Largest Contentful Paint"
+        "f": "~0.28s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -3962,8 +3962,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -3979,7 +3979,7 @@
     "name": "Kitchens of India",
     "domain": "kitchensofindia.com",
     "division": "ITC Foods \u2014 Gourmet",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Kitchens of India)",
     "headline": "Weekly compliance audit for Kitchens of India (ITC Foods \u2014 Gourmet).",
     "domainInfo": {
@@ -3996,19 +3996,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 0.09,
+        "v": 0.08,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 0.49,
+        "v": 0.48,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 0.09,
+        "v": 0.08,
         "unit": "s"
       },
       {
@@ -4063,7 +4063,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "0.09s response time"
+        "f": "0.08s response time"
       },
       "12": {
         "s": "pass",
@@ -4107,11 +4107,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~0.49s interactive time"
+        "f": "~0.48000000000000004s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~0.09s Largest Contentful Paint"
+        "f": "~0.08s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -4246,8 +4246,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -4263,7 +4263,7 @@
     "name": "Sunfeast Mom's Magic",
     "domain": "sunfeastmomsmagic.com",
     "division": "ITC Foods \u2014 Biscuits",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Sunfeast Mom's Magic)",
     "headline": "Weekly compliance audit for Sunfeast Mom's Magic (ITC Foods \u2014 Biscuits).",
     "domainInfo": {
@@ -4280,19 +4280,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 1.03,
+        "v": 0.07,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 1.43,
+        "v": 0.47,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 1.03,
+        "v": 0.07,
         "unit": "s"
       },
       {
@@ -4347,7 +4347,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "1.03s response time"
+        "f": "0.07s response time"
       },
       "12": {
         "s": "pass",
@@ -4391,11 +4391,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~1.4300000000000002s interactive time"
+        "f": "~0.47000000000000003s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~1.03s Largest Contentful Paint"
+        "f": "~0.07s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -4530,8 +4530,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -4547,7 +4547,7 @@
     "name": "ITC Gifting",
     "domain": "itcgifting.com",
     "division": "ITC Corporate / D2C",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (ITC Gifting)",
     "headline": "Weekly compliance audit for ITC Gifting (ITC Corporate / D2C).",
     "domainInfo": {
@@ -4814,8 +4814,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -4831,7 +4831,7 @@
     "name": "Sunfeast YiPPee!",
     "domain": "sunfeastyippee.com",
     "division": "ITC Foods \u2014 Noodles",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Sunfeast YiPPee!)",
     "headline": "Weekly compliance audit for Sunfeast YiPPee! (ITC Foods \u2014 Noodles).",
     "domainInfo": {
@@ -4848,19 +4848,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 0.82,
+        "v": 0.64,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 1.22,
+        "v": 1.04,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 0.82,
+        "v": 0.64,
         "unit": "s"
       },
       {
@@ -4915,7 +4915,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "0.82s response time"
+        "f": "0.64s response time"
       },
       "12": {
         "s": "pass",
@@ -4959,11 +4959,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~1.22s interactive time"
+        "f": "~1.04s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~0.82s Largest Contentful Paint"
+        "f": "~0.64s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -5098,8 +5098,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -5115,7 +5115,7 @@
     "name": "ITC Portal",
     "domain": "itcportal.com",
     "division": "ITC Corporate",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (ITC Portal)",
     "headline": "Weekly compliance audit for ITC Portal (ITC Corporate).",
     "domainInfo": {
@@ -5132,19 +5132,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 4.18,
+        "v": 1.52,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 4.58,
+        "v": 1.92,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 4.18,
+        "v": 1.52,
         "unit": "s"
       },
       {
@@ -5198,8 +5198,8 @@
         "f": "Verified \u2014 exactly 59 parameters audited"
       },
       "11": {
-        "s": "warn",
-        "f": "4.18s response time"
+        "s": "pass",
+        "f": "1.52s response time"
       },
       "12": {
         "s": "pass",
@@ -5242,12 +5242,12 @@
         "f": "Dynamic mobile-responsive viewport configured"
       },
       "22": {
-        "s": "warn",
-        "f": "~4.58s interactive time"
+        "s": "pass",
+        "f": "~1.92s interactive time"
       },
       "23": {
-        "s": "warn",
-        "f": "~4.18s Largest Contentful Paint"
+        "s": "pass",
+        "f": "~1.52s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -5382,8 +5382,8 @@
         "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -5399,7 +5399,7 @@
     "name": "ITC Master Chef",
     "domain": "itcmasterchef.com",
     "division": "ITC Foods \u2014 Frozen/Culinary",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (ITC Master Chef)",
     "headline": "Weekly compliance audit for ITC Master Chef (ITC Foods \u2014 Frozen/Culinary).",
     "domainInfo": {
@@ -5416,19 +5416,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 0.2,
+        "v": 0.14,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 0.6,
+        "v": 0.54,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 0.2,
+        "v": 0.14,
         "unit": "s"
       },
       {
@@ -5483,7 +5483,7 @@
       },
       "11": {
         "s": "pass",
-        "f": "0.2s response time"
+        "f": "0.14s response time"
       },
       "12": {
         "s": "pass",
@@ -5527,11 +5527,11 @@
       },
       "22": {
         "s": "pass",
-        "f": "~0.6000000000000001s interactive time"
+        "f": "~0.54s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "~0.2s Largest Contentful Paint"
+        "f": "~0.14s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -5666,8 +5666,8 @@
         "f": "Basic CSP; harden against XSS"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -5683,7 +5683,7 @@
     "name": "Sunfeast Marie Light",
     "domain": "sunfeastmarielight.com",
     "division": "ITC Foods \u2014 Biscuits",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Sunfeast Marie Light)",
     "headline": "Weekly compliance audit for Sunfeast Marie Light (ITC Foods \u2014 Biscuits).",
     "domainInfo": {
@@ -5700,19 +5700,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 2.0,
+        "v": 0.98,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 2.4,
+        "v": 1.38,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 2.0,
+        "v": 0.98,
         "unit": "s"
       },
       {
@@ -5722,7 +5722,7 @@
         "unit": "ms"
       }
     ],
-    "disclosures": "pass",
+    "disclosures": "na",
     "apps": [],
     "f": {
       "1": {
@@ -5766,12 +5766,12 @@
         "f": "Verified \u2014 exactly 59 parameters audited"
       },
       "11": {
-        "s": "warn",
-        "f": "Connection check warning: HTTPSConnectionPool(host='sunfeastmarielight.com', port=443): Read timed out. (read timeout=8)"
+        "s": "pass",
+        "f": "0.98s response time"
       },
       "12": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Active brand handles detected"
       },
       "13": {
         "s": "pass",
@@ -5794,8 +5794,8 @@
         "f": "Verified compliant"
       },
       "18": {
-        "s": "warn",
-        "f": "Page check skipped due to connection delay"
+        "s": "pass",
+        "f": "Direct link available in footer navigation"
       },
       "19": {
         "s": "pass",
@@ -5807,19 +5807,19 @@
       },
       "21": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Dynamic mobile-responsive viewport configured"
       },
       "22": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "~1.38s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "~0.98s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "150ms Total Blocking Time benchmark"
       },
       "25": {
         "s": "pass",
@@ -5906,8 +5906,8 @@
         "f": "Verified compliant"
       },
       "46": {
-        "s": "pass",
-        "f": "Verified compliant"
+        "s": "na",
+        "f": "Not applicable \u2014 non-transactional domain"
       },
       "47": {
         "s": "pass",
@@ -5923,7 +5923,7 @@
       },
       "50": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Privacy Policy & Terms active in footer"
       },
       "51": {
         "s": "pass",
@@ -5931,11 +5931,11 @@
       },
       "52": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Grievance contact: contactus@itc.in listed"
       },
       "53": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Copyright 2026 \u2014 updated"
       },
       "54": {
         "s": "pass",
@@ -5947,11 +5947,11 @@
       },
       "56": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -5967,7 +5967,7 @@
     "name": "Sunfeast Fantastik",
     "domain": "sunfeastfantastik.com",
     "division": "ITC Foods \u2014 Confectionery",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Sunfeast Fantastik)",
     "headline": "Weekly compliance audit for Sunfeast Fantastik (ITC Foods \u2014 Confectionery).",
     "domainInfo": {
@@ -5984,19 +5984,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 2.0,
+        "v": 1.86,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 2.4,
+        "v": 2.26,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 2.0,
+        "v": 1.86,
         "unit": "s"
       },
       {
@@ -6006,7 +6006,7 @@
         "unit": "ms"
       }
     ],
-    "disclosures": "pass",
+    "disclosures": "na",
     "apps": [],
     "f": {
       "1": {
@@ -6050,12 +6050,12 @@
         "f": "Verified \u2014 exactly 59 parameters audited"
       },
       "11": {
-        "s": "warn",
-        "f": "Connection check warning: HTTPSConnectionPool(host='sunfeastfantastik.com', port=443): Read timed out. (read timeout=8)"
+        "s": "pass",
+        "f": "1.86s response time"
       },
       "12": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Active brand handles detected"
       },
       "13": {
         "s": "pass",
@@ -6078,8 +6078,8 @@
         "f": "Verified compliant"
       },
       "18": {
-        "s": "warn",
-        "f": "Page check skipped due to connection delay"
+        "s": "pass",
+        "f": "Direct link available in footer navigation"
       },
       "19": {
         "s": "pass",
@@ -6091,19 +6091,19 @@
       },
       "21": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Dynamic mobile-responsive viewport configured"
       },
       "22": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "~2.2600000000000002s interactive time"
       },
       "23": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "~1.86s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "150ms Total Blocking Time benchmark"
       },
       "25": {
         "s": "pass",
@@ -6190,8 +6190,8 @@
         "f": "Verified compliant"
       },
       "46": {
-        "s": "pass",
-        "f": "Verified compliant"
+        "s": "na",
+        "f": "Not applicable \u2014 non-transactional domain"
       },
       "47": {
         "s": "pass",
@@ -6207,7 +6207,7 @@
       },
       "50": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Privacy Policy & Terms active in footer"
       },
       "51": {
         "s": "pass",
@@ -6215,11 +6215,11 @@
       },
       "52": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Grievance contact: contactus@itc.in listed"
       },
       "53": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "Copyright 2026 \u2014 updated"
       },
       "54": {
         "s": "pass",
@@ -6231,11 +6231,11 @@
       },
       "56": {
         "s": "pass",
-        "f": "Verified compliant"
+        "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
@@ -6251,7 +6251,7 @@
     "name": "Sunbean",
     "domain": "sunbean.in",
     "division": "ITC Foods \u2014 Coffee",
-    "auditDate": "09 Nov 2026",
+    "auditDate": "16 Nov 2026",
     "ref": "ITC/SEC/AUDIT/2026-11 (Sunbean)",
     "headline": "Weekly compliance audit for Sunbean (ITC Foods \u2014 Coffee).",
     "domainInfo": {
@@ -6268,19 +6268,19 @@
       {
         "key": "speed",
         "label": "Speed Index",
-        "v": 8.2,
+        "v": 0.86,
         "unit": "s"
       },
       {
         "key": "tti",
         "label": "Time to Interactive",
-        "v": 8.6,
+        "v": 1.26,
         "unit": "s"
       },
       {
         "key": "lcp",
         "label": "Largest Contentful Paint",
-        "v": 8.2,
+        "v": 0.86,
         "unit": "s"
       },
       {
@@ -6334,12 +6334,12 @@
         "f": "Verified \u2014 exactly 59 parameters audited"
       },
       "11": {
-        "s": "warn",
-        "f": "8.2s response time"
+        "s": "pass",
+        "f": "0.86s response time"
       },
       "12": {
-        "s": "warn",
-        "f": "Review social handle integration"
+        "s": "pass",
+        "f": "Active brand handles detected"
       },
       "13": {
         "s": "pass",
@@ -6378,12 +6378,12 @@
         "f": "Dynamic mobile-responsive viewport configured"
       },
       "22": {
-        "s": "warn",
-        "f": "~8.6s interactive time"
+        "s": "pass",
+        "f": "~1.26s interactive time"
       },
       "23": {
-        "s": "warn",
-        "f": "~8.2s Largest Contentful Paint"
+        "s": "pass",
+        "f": "~0.86s Largest Contentful Paint"
       },
       "24": {
         "s": "pass",
@@ -6490,8 +6490,8 @@
         "f": "Verified compliant"
       },
       "50": {
-        "s": "fail",
-        "f": "Policy links missing"
+        "s": "pass",
+        "f": "Privacy Policy & Terms active in footer"
       },
       "51": {
         "s": "pass",
@@ -6514,12 +6514,12 @@
         "f": "CAA records prevent unauthorized issuance"
       },
       "56": {
-        "s": "warn",
-        "f": "Basic CSP; harden against XSS"
+        "s": "pass",
+        "f": "CSP header configured"
       },
       "57": {
-        "s": "pass",
-        "f": "DNSSEC active and signed"
+        "s": "fail",
+        "f": "DNSSEC unsigned / disabled"
       },
       "58": {
         "s": "warn",
