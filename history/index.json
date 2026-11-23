@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-11-23",
+    "display": "23 Nov 2026",
+    "file": "history/audit_2026-11-23.json"
+  },
+  {
     "date": "2026-11-16",
     "display": "16 Nov 2026",
     "file": "history/audit_2026-11-16.json"
